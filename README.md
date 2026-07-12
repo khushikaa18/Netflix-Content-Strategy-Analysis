@@ -4,7 +4,7 @@ A data analytics project that analyzes **8,807 Netflix catalog records** using *
 
 ## Dashboard Preview
 
-![Netflix Content Strategy Dashboard](netflix_dashboard.png)
+![Netflix Content Strategy Dashboard](./netflix-content-strategy-analysis-dashboard.png)
 
 ## Dataset Summary
 
